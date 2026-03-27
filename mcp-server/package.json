@@ -1,0 +1,16 @@
+{
+  "name": "voice-agent-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for voice agent platform selection and management",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "voice-agent", "claude", "anthropic"],
+  "license": "MIT"
+}
